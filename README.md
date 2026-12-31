@@ -59,7 +59,7 @@ Needs Python 3.11 or newer. The first run downloads the regulation from the EU P
 Office.
 
 ```bash
-git clone https://github.com/smrutiranjangoc/genai-answer-assurance.git
+git clone https://github.com/smrutiranjan2025/genai-answer-assurance.git
 cd genai-answer-assurance
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
