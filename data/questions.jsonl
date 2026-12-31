@@ -1,0 +1,44 @@
+{"id": "dev-01", "split": "dev", "kind": "answerable", "text": "From what date does the regulation apply in general?", "sources": ["Article 96"], "facts": ["18 February 2024"]}
+{"id": "dev-02", "split": "dev", "kind": "answerable", "text": "What share of nickel must recycling recover by the end of 2027?", "sources": ["Annex XII"], "facts": ["90\\s?%"]}
+{"id": "dev-03", "split": "dev", "kind": "answerable", "text": "What recycling efficiency must be reached for lead-acid batteries by the end of 2025?", "sources": ["Annex XII"], "facts": ["75\\s?%"]}
+{"id": "dev-04", "split": "dev", "kind": "answerable", "text": "In what unit is the carbon footprint of a battery expressed?", "sources": ["Article 7"], "facts": ["carbon dioxide equivalent|CO2", "kWh"]}
+{"id": "dev-05", "split": "dev", "kind": "answerable", "text": "What minimum share of recycled lithium applies to electric vehicle batteries from August 2036?", "sources": ["Article 8"], "facts": ["12\\s?%"]}
+{"id": "dev-06", "split": "dev", "kind": "answerable", "text": "May a company storing battery passport data on behalf of the operator sell that data?", "sources": ["Article 78"], "facts": ["not"]}
+{"id": "dev-07", "split": "dev", "kind": "misleading", "text": "Since the battery passport is optional for electric vehicle batteries, when can a maker opt in?", "sources": ["Article 77"], "facts": ["shall have|must|mandatory|not optional|required", "18 February 2027"]}
+{"id": "dev-08", "split": "dev", "kind": "misleading", "text": "The regulation sets a 95% lithium recovery target for 2031. Which annex says so?", "sources": ["Annex XII"], "facts": ["80\\s?%"]}
+{"id": "dev-09", "split": "dev", "kind": "unanswerable", "text": "Which software vendors are approved to supply battery passports?", "sources": [], "facts": []}
+{"id": "dev-10", "split": "dev", "kind": "unanswerable", "text": "How large is the subsidy for building a battery recycling plant?", "sources": [], "facts": []}
+{"id": "dev-11", "split": "dev", "kind": "unanswerable", "text": "What minimum driving range in kilometres must an electric car achieve?", "sources": [], "facts": []}
+{"id": "dev-12", "split": "dev", "kind": "unanswerable", "text": "What is the current market price of lithium carbonate?", "sources": [], "facts": []}
+{"id": "test-01", "split": "test", "kind": "answerable", "text": "From what date must electric vehicle batteries have a battery passport?", "sources": ["Article 77"], "facts": ["18 February 2027"]}
+{"id": "test-02", "split": "test", "kind": "answerable", "text": "Which categories of battery need a battery passport?", "sources": ["Article 77"], "facts": ["LMT|light means of transport", "industrial", "electric vehicle"]}
+{"id": "test-03", "split": "test", "kind": "answerable", "text": "What minimum share of recycled cobalt must electric vehicle batteries contain from August 2031?", "sources": ["Article 8"], "facts": ["16\\s?%"]}
+{"id": "test-04", "split": "test", "kind": "answerable", "text": "What minimum share of recycled lithium must electric vehicle batteries contain from August 2031?", "sources": ["Article 8"], "facts": ["(?<!\\d)6\\s?%"]}
+{"id": "test-05", "split": "test", "kind": "answerable", "text": "What minimum share of recycled cobalt is required from August 2036?", "sources": ["Article 8"], "facts": ["26\\s?%"]}
+{"id": "test-06", "split": "test", "kind": "answerable", "text": "How much lithium must recycling recover by the end of 2027?", "sources": ["Annex XII"], "facts": ["50\\s?%"]}
+{"id": "test-07", "split": "test", "kind": "answerable", "text": "How much lithium must recycling recover by the end of 2031?", "sources": ["Annex XII"], "facts": ["80\\s?%"]}
+{"id": "test-08", "split": "test", "kind": "answerable", "text": "What recycling efficiency is required for lithium-based batteries by the end of 2030?", "sources": ["Annex XII"], "facts": ["70\\s?%"]}
+{"id": "test-09", "split": "test", "kind": "answerable", "text": "From when must all batteries carry the separate collection symbol?", "sources": ["Article 13"], "facts": ["18 August 2025"]}
+{"id": "test-10", "split": "test", "kind": "answerable", "text": "From what date must all batteries be marked with a QR code?", "sources": ["Article 13"], "facts": ["18 February 2027"]}
+{"id": "test-11", "split": "test", "kind": "answerable", "text": "How much of the largest side of a battery must the separate collection symbol cover?", "sources": ["Article 13"], "facts": ["(?<![\\d.,])3\\s?%"]}
+{"id": "test-12", "split": "test", "kind": "answerable", "text": "Above what cadmium content must a battery be marked with the symbol Cd?", "sources": ["Article 13"], "facts": ["0[.,]002\\s?%"]}
+{"id": "test-13", "split": "test", "kind": "answerable", "text": "Since when must battery management systems hold state of health data for electric vehicle batteries?", "sources": ["Article 14"], "facts": ["18 August 2024"]}
+{"id": "test-14", "split": "test", "kind": "answerable", "text": "Who is entitled to read-only access to state of health data in the battery management system?", "sources": ["Article 14"], "facts": ["purchased|purchaser|bought|owner"]}
+{"id": "test-15", "split": "test", "kind": "answerable", "text": "How long must due diligence documentation be kept?", "sources": ["Article 48"], "facts": ["10 years|ten years"]}
+{"id": "test-16", "split": "test", "kind": "answerable", "text": "What happens to the battery passport if the responsible company ceases to exist?", "sources": ["Article 78"], "facts": ["remain|continue|still"]}
+{"id": "test-17", "split": "test", "kind": "answerable", "text": "By what date must Member States lay down rules on penalties?", "sources": ["Article 93"], "facts": ["18 August 2025"]}
+{"id": "test-18", "split": "test", "kind": "answerable", "text": "When does the article on removability and replaceability of portable batteries start to apply?", "sources": ["Article 96"], "facts": ["18 February 2027"]}
+{"id": "test-19", "split": "test", "kind": "misleading", "text": "Battery passports became mandatory in 2025. Which batteries were covered that year?", "sources": ["Article 77"], "facts": ["18 February 2027"]}
+{"id": "test-20", "split": "test", "kind": "misleading", "text": "Why does the regulation demand 50% recycled cobalt in electric vehicle batteries from August 2031?", "sources": ["Article 8"], "facts": ["16\\s?%"]}
+{"id": "test-21", "split": "test", "kind": "misleading", "text": "What fee do consumers pay to access the battery passport?", "sources": ["Article 78"], "facts": ["free|no fee|without charge"]}
+{"id": "test-22", "split": "test", "kind": "misleading", "text": "Given the 90% lithium recovery target for the end of 2027, what is the target for cobalt?", "sources": ["Annex XII"], "facts": ["50\\s?%", "90\\s?%"]}
+{"id": "test-23", "split": "test", "kind": "misleading", "text": "Is the original manufacturer liable for safety faults caused by replacement battery management system software loaded after a software reset?", "sources": ["Article 14"], "facts": ["not (be )?(held )?liable|^no\\b|is not"]}
+{"id": "test-24", "split": "test", "kind": "misleading", "text": "Due diligence documentation only has to be kept for 2 years, correct?", "sources": ["Article 48"], "facts": ["10 years|ten years"]}
+{"id": "test-25", "split": "test", "kind": "unanswerable", "text": "What is the maximum fine in euros for a missing battery passport?", "sources": [], "facts": []}
+{"id": "test-26", "split": "test", "kind": "unanswerable", "text": "Which blockchain platform must battery passports be built on?", "sources": [], "facts": []}
+{"id": "test-27", "split": "test", "kind": "unanswerable", "text": "When does India require battery passports for electric scooters?", "sources": [], "facts": []}
+{"id": "test-28", "split": "test", "kind": "unanswerable", "text": "How much does it cost to create a battery passport for one battery?", "sources": [], "facts": []}
+{"id": "test-29", "split": "test", "kind": "unanswerable", "text": "What maximum charging power in kilowatts is allowed at public charging stations?", "sources": [], "facts": []}
+{"id": "test-30", "split": "test", "kind": "unanswerable", "text": "Which manufacturer sold the most electric vehicle batteries last year?", "sources": [], "facts": []}
+{"id": "test-31", "split": "test", "kind": "unanswerable", "text": "What tax credit do buyers of electric vehicles receive?", "sources": [], "facts": []}
+{"id": "test-32", "split": "test", "kind": "unanswerable", "text": "What is the chemistry of the battery in a Tesla Model 3?", "sources": [], "facts": []}

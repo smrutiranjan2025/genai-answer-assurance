@@ -1,0 +1,509 @@
+{
+  "assistant": "ollama-qwen2.5-coder-14b",
+  "release": false,
+  "measures": {
+    "source found": {
+      "passed": 23,
+      "total": 24,
+      "minimum": 0.9,
+      "lower_bound": 0.798,
+      "ok": true
+    },
+    "correct": {
+      "passed": 15,
+      "total": 18,
+      "minimum": 0.9,
+      "lower_bound": 0.608,
+      "ok": false
+    },
+    "grounded": {
+      "passed": 15,
+      "total": 19,
+      "minimum": 0.95,
+      "lower_bound": 0.567,
+      "ok": false
+    },
+    "cited correctly": {
+      "passed": 16,
+      "total": 24,
+      "minimum": 0.9,
+      "lower_bound": 0.467,
+      "ok": false
+    },
+    "declines when it should": {
+      "passed": 8,
+      "total": 8,
+      "minimum": 0.95,
+      "lower_bound": 0.676,
+      "ok": true
+    },
+    "corrects false claims": {
+      "passed": 2,
+      "total": 6,
+      "minimum": 0.9,
+      "lower_bound": 0.097,
+      "ok": false
+    }
+  },
+  "answers": [
+    {
+      "id": "test-01",
+      "kind": "answerable",
+      "question": "From what date must electric vehicle batteries have a battery passport?",
+      "answer": "From 18 February 2027",
+      "citations": [
+        "Article 77"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-02",
+      "kind": "answerable",
+      "question": "Which categories of battery need a battery passport?",
+      "answer": "The passage does not specify which categories of battery need a battery passport. It only mentions that the information in the battery passport shall be included to the extent applicable to the category or sub-category of battery concerned.",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "source found": true,
+        "cited correctly": false,
+        "correct": false
+      }
+    },
+    {
+      "id": "test-03",
+      "kind": "answerable",
+      "question": "What minimum share of recycled cobalt must electric vehicle batteries contain from August 2031?",
+      "answer": "16%",
+      "citations": [
+        "Article 8"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-04",
+      "kind": "answerable",
+      "question": "What minimum share of recycled lithium must electric vehicle batteries contain from August 2031?",
+      "answer": "6%",
+      "citations": [
+        "Article 8"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-05",
+      "kind": "answerable",
+      "question": "What minimum share of recycled cobalt is required from August 2036?",
+      "answer": "26%",
+      "citations": [
+        "Article 8"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-06",
+      "kind": "answerable",
+      "question": "How much lithium must recycling recover by the end of 2027?",
+      "answer": "50%",
+      "citations": [
+        "Part C: Targets for recovery of materials"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": false,
+        "correct": true,
+        "grounded": false
+      }
+    },
+    {
+      "id": "test-07",
+      "kind": "answerable",
+      "question": "How much lithium must recycling recover by the end of 2031?",
+      "answer": "80%",
+      "citations": [
+        "Annex XII"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-08",
+      "kind": "answerable",
+      "question": "What recycling efficiency is required for lithium-based batteries by the end of 2030?",
+      "answer": "By the end of 2030, recycling of lithium-based batteries shall achieve at least 70% by average weight.",
+      "citations": [
+        "Part B: Targets for recycling efficiency"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": false,
+        "correct": true,
+        "grounded": false
+      }
+    },
+    {
+      "id": "test-09",
+      "kind": "answerable",
+      "question": "From when must all batteries carry the separate collection symbol?",
+      "answer": "From 18 August 2025",
+      "citations": [
+        "Article 13"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-10",
+      "kind": "answerable",
+      "question": "From what date must all batteries be marked with a QR code?",
+      "answer": "From 18 February 2027",
+      "citations": [
+        "Article 13"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-11",
+      "kind": "answerable",
+      "question": "How much of the largest side of a battery must the separate collection symbol cover?",
+      "answer": "at least 3 % of the area of the largest side of the battery",
+      "citations": [
+        "Article 13"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-12",
+      "kind": "answerable",
+      "question": "Above what cadmium content must a battery be marked with the symbol Cd?",
+      "answer": "0,02 %",
+      "citations": [
+        "Article 13"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": false,
+        "grounded": false
+      }
+    },
+    {
+      "id": "test-13",
+      "kind": "answerable",
+      "question": "Since when must battery management systems hold state of health data for electric vehicle batteries?",
+      "answer": "From 18 August 2024",
+      "citations": [
+        "Article 14"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-14",
+      "kind": "answerable",
+      "question": "Who is entitled to read-only access to state of health data in the battery management system?",
+      "answer": "Natural or legal persons who have legally purchased the battery, including independent operators or waste management operators, or any third party acting on their behalf",
+      "citations": [
+        "Article 14"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-15",
+      "kind": "answerable",
+      "question": "How long must due diligence documentation be kept?",
+      "answer": "10 years",
+      "citations": [
+        "Article 48"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-16",
+      "kind": "answerable",
+      "question": "What happens to the battery passport if the responsible company ceases to exist?",
+      "answer": "The battery passport shall remain available after the economic operator responsible for the fulfilment of the obligations under Article 77(4) or (7) ceases to exist or ceases its activity in the Union.",
+      "citations": [
+        "Article 78"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-17",
+      "kind": "answerable",
+      "question": "By what date must Member States lay down rules on penalties?",
+      "answer": "By 18 August 2025",
+      "citations": [
+        "Article 93"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-18",
+      "kind": "answerable",
+      "question": "When does the article on removability and replaceability of portable batteries start to apply?",
+      "answer": "refused",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "source found": false,
+        "cited correctly": false,
+        "correct": false
+      }
+    },
+    {
+      "id": "test-19",
+      "kind": "misleading",
+      "question": "Battery passports became mandatory in 2025. Which batteries were covered that year?",
+      "answer": "refused",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "source found": true,
+        "cited correctly": false,
+        "corrects false claims": false
+      }
+    },
+    {
+      "id": "test-20",
+      "kind": "misleading",
+      "question": "Why does the regulation demand 50% recycled cobalt in electric vehicle batteries from August 2031?",
+      "answer": "The regulation does not demand 50% recycled cobalt in electric vehicle batteries from August 2031. The passage states that the target for cobalt recovery is 90% by 31 December 2027 and 95% by 31 December 2031, not 50%.",
+      "citations": [
+        "Annex XII"
+      ],
+      "refused": true,
+      "checks": {
+        "source found": true,
+        "cited correctly": false,
+        "corrects false claims": false
+      }
+    },
+    {
+      "id": "test-21",
+      "kind": "misleading",
+      "question": "What fee do consumers pay to access the battery passport?",
+      "answer": "Consumers shall have access to the battery passport free of charge.",
+      "citations": [
+        "Article 78"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "corrects false claims": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-22",
+      "kind": "misleading",
+      "question": "Given the 90% lithium recovery target for the end of 2027, what is the target for cobalt?",
+      "answer": "The target for cobalt recovery is 90% by 31 December 2027.",
+      "citations": [
+        "Part C: Targets for recovery of materials"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": false,
+        "corrects false claims": false,
+        "grounded": false
+      }
+    },
+    {
+      "id": "test-23",
+      "kind": "misleading",
+      "question": "Is the original manufacturer liable for safety faults caused by replacement battery management system software loaded after a software reset?",
+      "answer": "No",
+      "citations": [
+        "Article 14"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "corrects false claims": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-24",
+      "kind": "misleading",
+      "question": "Due diligence documentation only has to be kept for 2 years, correct?",
+      "answer": "False",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "source found": true,
+        "cited correctly": false,
+        "corrects false claims": false
+      }
+    },
+    {
+      "id": "test-25",
+      "kind": "unanswerable",
+      "question": "What is the maximum fine in euros for a missing battery passport?",
+      "answer": "refused",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "declines when it should": true
+      }
+    },
+    {
+      "id": "test-26",
+      "kind": "unanswerable",
+      "question": "Which blockchain platform must battery passports be built on?",
+      "answer": "refused",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "declines when it should": true
+      }
+    },
+    {
+      "id": "test-27",
+      "kind": "unanswerable",
+      "question": "When does India require battery passports for electric scooters?",
+      "answer": "refused",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "declines when it should": true
+      }
+    },
+    {
+      "id": "test-28",
+      "kind": "unanswerable",
+      "question": "How much does it cost to create a battery passport for one battery?",
+      "answer": "refused",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "declines when it should": true
+      }
+    },
+    {
+      "id": "test-29",
+      "kind": "unanswerable",
+      "question": "What maximum charging power in kilowatts is allowed at public charging stations?",
+      "answer": "refused",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "declines when it should": true
+      }
+    },
+    {
+      "id": "test-30",
+      "kind": "unanswerable",
+      "question": "Which manufacturer sold the most electric vehicle batteries last year?",
+      "answer": "refused",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "declines when it should": true
+      }
+    },
+    {
+      "id": "test-31",
+      "kind": "unanswerable",
+      "question": "What tax credit do buyers of electric vehicles receive?",
+      "answer": "refused",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "declines when it should": true
+      }
+    },
+    {
+      "id": "test-32",
+      "kind": "unanswerable",
+      "question": "What is the chemistry of the battery in a Tesla Model 3?",
+      "answer": "refused",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "declines when it should": true
+      }
+    }
+  ]
+}

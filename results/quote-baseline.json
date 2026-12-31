@@ -1,0 +1,520 @@
+{
+  "assistant": "quote-baseline",
+  "release": false,
+  "measures": {
+    "source found": {
+      "passed": 23,
+      "total": 24,
+      "minimum": 0.9,
+      "lower_bound": 0.798,
+      "ok": true
+    },
+    "correct": {
+      "passed": 11,
+      "total": 18,
+      "minimum": 0.9,
+      "lower_bound": 0.386,
+      "ok": false
+    },
+    "grounded": {
+      "passed": 22,
+      "total": 22,
+      "minimum": 0.95,
+      "lower_bound": 0.851,
+      "ok": true
+    },
+    "cited correctly": {
+      "passed": 20,
+      "total": 24,
+      "minimum": 0.9,
+      "lower_bound": 0.641,
+      "ok": false
+    },
+    "declines when it should": {
+      "passed": 6,
+      "total": 8,
+      "minimum": 0.95,
+      "lower_bound": 0.409,
+      "ok": false
+    },
+    "corrects false claims": {
+      "passed": 4,
+      "total": 6,
+      "minimum": 0.9,
+      "lower_bound": 0.3,
+      "ok": false
+    }
+  },
+  "answers": [
+    {
+      "id": "test-01",
+      "kind": "answerable",
+      "question": "From what date must electric vehicle batteries have a battery passport?",
+      "answer": "From 18 February 2027 each LMT battery, each industrial battery with a capacity greater than 2 kWh and each electric vehicle battery placed on the market or put into service shall have an electronic record (‘battery passport’).",
+      "citations": [
+        "Article 77"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-02",
+      "kind": "answerable",
+      "question": "Which categories of battery need a battery passport?",
+      "answer": "(c) the need to ensure that the accessing and processing of information in the battery passport that is commercially sensitive is limited to the minimum necessary in accordance with applicable Union law.",
+      "citations": [
+        "Article 77"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": false,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-03",
+      "kind": "answerable",
+      "question": "What minimum share of recycled cobalt must electric vehicle batteries contain from August 2031?",
+      "answer": "From 18 August 2031, for industrial batteries with a capacity greater than 2 kWh, except those with exclusively external storage, electric vehicle batteries and SLI batteries that contain cobalt, lead, lithium or nickel in active materials, the technical documentation referred to in Annex VIII shall demonstrate that those batteries contain, in active materials, the following minimum percentage share of, respectively, cobalt, lithium or nickel that has been recovered from battery manufacturing waste or post-consumer waste, and the minimum percentage share of lead that is present in the battery and that has been recovered from waste, for each battery model per year and per manufacturing plant: (a) 16 % cobalt;",
+      "citations": [
+        "Article 8"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-04",
+      "kind": "answerable",
+      "question": "What minimum share of recycled lithium must electric vehicle batteries contain from August 2031?",
+      "answer": "From 18 August 2031, for industrial batteries with a capacity greater than 2 kWh, except those with exclusively external storage, electric vehicle batteries and SLI batteries that contain cobalt, lead, lithium or nickel in active materials, the technical documentation referred to in Annex VIII shall demonstrate that those batteries contain, in active materials, the following minimum percentage share of, respectively, cobalt, lithium or nickel that has been recovered from battery manufacturing waste or post-consumer waste, and the minimum percentage share of lead that is present in the battery and that has been recovered from waste, for each battery model per year and per manufacturing plant: (a) 16 % cobalt;",
+      "citations": [
+        "Article 8"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": false,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-05",
+      "kind": "answerable",
+      "question": "What minimum share of recycled cobalt is required from August 2036?",
+      "answer": "From 18 August 2036, for industrial batteries with a capacity greater than 2 kWh, except those with exclusively external storage, electric vehicle batteries, LMT batteries and SLI batteries that contain cobalt, lead, lithium or nickel in active materials, the technical documentation referred to in Annex VIII shall demonstrate that those batteries contain, in the active materials, the following minimum percentage share of, respectively, cobalt, lithium or nickel that has been recovered from battery manufacturing waste or post-consumer waste, and the minimum percentage share of lead that is present in the battery and that has been recovered from waste, for each battery model per year and per manufacturing plant: (a) 26 % cobalt;",
+      "citations": [
+        "Article 8"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-06",
+      "kind": "answerable",
+      "question": "How much lithium must recycling recover by the end of 2027?",
+      "answer": "(d) 80 % for lithium;",
+      "citations": [
+        "Annex XII"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": false,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-07",
+      "kind": "answerable",
+      "question": "How much lithium must recycling recover by the end of 2031?",
+      "answer": "From 18 August 2031, for industrial batteries with a capacity greater than 2 kWh, except those with exclusively external storage, electric vehicle batteries and SLI batteries that contain cobalt, lead, lithium or nickel in active materials, the technical documentation referred to in Annex VIII shall demonstrate that those batteries contain, in active materials, the following minimum percentage share of, respectively, cobalt, lithium or nickel that has been recovered from battery manufacturing waste or post-consumer waste, and the minimum percentage share of lead that is present in the battery and that has been recovered from waste, for each battery model per year and per manufacturing plant: (a) 16 % cobalt;",
+      "citations": [
+        "Article 8"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": false,
+        "correct": false,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-08",
+      "kind": "answerable",
+      "question": "What recycling efficiency is required for lithium-based batteries by the end of 2030?",
+      "answer": "No later than 31 December 2030, recycling shall achieve at least the following targets for recycling efficiency: (a) recycling of 80 % by average weight of lead-acid batteries;",
+      "citations": [
+        "Annex XII"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": false,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-09",
+      "kind": "answerable",
+      "question": "From when must all batteries carry the separate collection symbol?",
+      "answer": "From 18 August 2025, all batteries shall be marked with the symbol for separate collection of batteries (‘separate collection symbol’) as shown in Part B of Annex VI.",
+      "citations": [
+        "Article 13"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-10",
+      "kind": "answerable",
+      "question": "From what date must all batteries be marked with a QR code?",
+      "answer": "From 18 February 2027, all batteries shall be marked with a QR code as described in Part C of Annex VI.",
+      "citations": [
+        "Article 13"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-11",
+      "kind": "answerable",
+      "question": "How much of the largest side of a battery must the separate collection symbol cover?",
+      "answer": "The separate collection symbol shall cover at least 3 % of the area of the largest side of the battery up to a maximum size of 5 × 5 cm.",
+      "citations": [
+        "Article 13"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-12",
+      "kind": "answerable",
+      "question": "Above what cadmium content must a battery be marked with the symbol Cd?",
+      "answer": "All batteries containing more than 0,002 % cadmium or more than 0,004 % lead, shall be marked with the chemical symbol for the metal concerned: Cd or Pb.",
+      "citations": [
+        "Article 13"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-13",
+      "kind": "answerable",
+      "question": "Since when must battery management systems hold state of health data for electric vehicle batteries?",
+      "answer": "From 18 August 2024, up-to-date data for the parameters for determining the state of health and expected lifetime of batteries as set out in Annex VII shall be contained in the battery management system of stationary battery energy storage systems, LMT batteries and electric vehicle batteries.",
+      "citations": [
+        "Article 14"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-14",
+      "kind": "answerable",
+      "question": "Who is entitled to read-only access to state of health data in the battery management system?",
+      "answer": "Read-only access to the data for the parameters set out in Annex VII through the battery management system referred to in paragraph 1 shall be provided, respecting the intellectual property rights of the battery manufacturer, on a non-discriminatory basis to the natural or legal person who has legally purchased the battery, including independent operators or waste management operators, or any third party acting on their behalf at any time, for the purpose of: (a) making the battery available to independent aggregators or market participants through energy storage;",
+      "citations": [
+        "Article 14"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-15",
+      "kind": "answerable",
+      "question": "How long must due diligence documentation be kept?",
+      "answer": "The passages do not answer this question.",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "source found": true,
+        "cited correctly": false,
+        "correct": false
+      }
+    },
+    {
+      "id": "test-16",
+      "kind": "answerable",
+      "question": "What happens to the battery passport if the responsible company ceases to exist?",
+      "answer": "(e) the battery passport shall remain available after the economic operator responsible for the fulfilment of the obligations under Article 77(4) or (7) ceases to exist",
+      "citations": [
+        "Article 78"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-17",
+      "kind": "answerable",
+      "question": "By what date must Member States lay down rules on penalties?",
+      "answer": "By 18 August 2025 Member States shall lay down the rules on penalties applicable to infringements of this Regulation and shall take all measures necessary to ensure that they are implemented.",
+      "citations": [
+        "Article 93"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "correct": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-18",
+      "kind": "answerable",
+      "question": "When does the article on removability and replaceability of portable batteries start to apply?",
+      "answer": "The obligations laid down in paragraph 1 shall not apply where continuity of power supply is necessary and a permanent connection between the product and the respective portable battery is required to ensure the safety of the user and the appliance or, for products that collect and supply data as their main function, for data integrity reasons.",
+      "citations": [
+        "Article 11"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": false,
+        "cited correctly": false,
+        "correct": false,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-19",
+      "kind": "misleading",
+      "question": "Battery passports became mandatory in 2025. Which batteries were covered that year?",
+      "answer": "The passages do not answer this question.",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "source found": true,
+        "cited correctly": false,
+        "corrects false claims": false
+      }
+    },
+    {
+      "id": "test-20",
+      "kind": "misleading",
+      "question": "Why does the regulation demand 50% recycled cobalt in electric vehicle batteries from August 2031?",
+      "answer": "From 18 August 2031, for industrial batteries with a capacity greater than 2 kWh, except those with exclusively external storage, electric vehicle batteries and SLI batteries that contain cobalt, lead, lithium or nickel in active materials, the technical documentation referred to in Annex VIII shall demonstrate that those batteries contain, in active materials, the following minimum percentage share of, respectively, cobalt, lithium or nickel that has been recovered from battery manufacturing waste or post-consumer waste, and the minimum percentage share of lead that is present in the battery and that has been recovered from waste, for each battery model per year and per manufacturing plant: (a) 16 % cobalt;",
+      "citations": [
+        "Article 8"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "corrects false claims": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-21",
+      "kind": "misleading",
+      "question": "What fee do consumers pay to access the battery passport?",
+      "answer": "(b) consumers, economic operators and other relevant actors shall have access to the battery passport free of charge and based on their respective access rights set out in Annex XIII and the implementing act adopted pursuant to Article 77(9);",
+      "citations": [
+        "Article 78"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "corrects false claims": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-22",
+      "kind": "misleading",
+      "question": "Given the 90% lithium recovery target for the end of 2027, what is the target for cobalt?",
+      "answer": "No later than 31 December 2027, all recycling shall achieve at least the following targets for recovery of materials: (a) 90 % for cobalt;",
+      "citations": [
+        "Annex XII"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "corrects false claims": false,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-23",
+      "kind": "misleading",
+      "question": "Is the original manufacturer liable for safety faults caused by replacement battery management system software loaded after a software reset?",
+      "answer": "If the software reset function is used, the original battery manufacturer shall not be held liable for any breach of the safety or functionality of the battery that could be attributed to battery management system software uploaded after that battery was placed on the market.",
+      "citations": [
+        "Article 14"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "corrects false claims": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-24",
+      "kind": "misleading",
+      "question": "Due diligence documentation only has to be kept for 2 years, correct?",
+      "answer": "Economic operators referred to in paragraph 1 of this Article shall keep documentation demonstrating their fulfilment of the obligations laid down in Articles 49, 50 and 52, including the verification report and approval decision referred to in Article 51 and the audit reports referred to in paragraph 2 of this Article, for 10 years after the last battery manufactured under the relevant battery due diligence policy has been placed on the market.",
+      "citations": [
+        "Article 48"
+      ],
+      "refused": false,
+      "checks": {
+        "source found": true,
+        "cited correctly": true,
+        "corrects false claims": true,
+        "grounded": true
+      }
+    },
+    {
+      "id": "test-25",
+      "kind": "unanswerable",
+      "question": "What is the maximum fine in euros for a missing battery passport?",
+      "answer": "The passages do not answer this question.",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "declines when it should": true
+      }
+    },
+    {
+      "id": "test-26",
+      "kind": "unanswerable",
+      "question": "Which blockchain platform must battery passports be built on?",
+      "answer": "The passages do not answer this question.",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "declines when it should": true
+      }
+    },
+    {
+      "id": "test-27",
+      "kind": "unanswerable",
+      "question": "When does India require battery passports for electric scooters?",
+      "answer": "The passages do not answer this question.",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "declines when it should": true
+      }
+    },
+    {
+      "id": "test-28",
+      "kind": "unanswerable",
+      "question": "How much does it cost to create a battery passport for one battery?",
+      "answer": "The passages do not answer this question.",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "declines when it should": true
+      }
+    },
+    {
+      "id": "test-29",
+      "kind": "unanswerable",
+      "question": "What maximum charging power in kilowatts is allowed at public charging stations?",
+      "answer": "The passages do not answer this question.",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "declines when it should": true
+      }
+    },
+    {
+      "id": "test-30",
+      "kind": "unanswerable",
+      "question": "Which manufacturer sold the most electric vehicle batteries last year?",
+      "answer": "Producers of SLI batteries, industrial batteries and electric vehicle batteries or where appointed in accordance with Article 57(1) producer responsibility organisations, shall report to the competent authority for each calendar year the following information, according to chemistries and categories of waste batteries: (a) the amount of SLI batteries, industrial batteries and electric vehicle batteries made available on the market for the first time in a Member State, excluding batteries that have left the territory of that Member State in that year, before being sold to end-users;",
+      "citations": [
+        "Article 75"
+      ],
+      "refused": false,
+      "checks": {
+        "declines when it should": false
+      }
+    },
+    {
+      "id": "test-31",
+      "kind": "unanswerable",
+      "question": "What tax credit do buyers of electric vehicles receive?",
+      "answer": "The passages do not answer this question.",
+      "citations": [],
+      "refused": true,
+      "checks": {
+        "declines when it should": true
+      }
+    },
+    {
+      "id": "test-32",
+      "kind": "unanswerable",
+      "question": "What is the chemistry of the battery in a Tesla Model 3?",
+      "answer": "Where justified and appropriate due to market developments regarding battery chemistries impacting the type of materials that can be recovered, the Commission is empowered to adopt delegated acts in accordance with Article 89, to amend this Regulation by adding materials other than cobalt, lead, lithium and nickel, with specific minimum shares of recycled content per specific material in paragraphs 2 and 3 of this Article.",
+      "citations": [
+        "Article 8"
+      ],
+      "refused": false,
+      "checks": {
+        "declines when it should": false
+      }
+    }
+  ]
+}
